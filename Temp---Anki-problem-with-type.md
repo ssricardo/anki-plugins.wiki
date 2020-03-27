@@ -1,0 +1,5 @@
+The current (and lastest) version of Anki has a problem with *type:cloze* cards.  
+
+At a first moment it may look like a problem with **Fill the blanks** add-on, but it's actually directly on Anki.  
+The image shows it happening (even without *Fill the blanks* installed) and a temporary workaournd.
+
