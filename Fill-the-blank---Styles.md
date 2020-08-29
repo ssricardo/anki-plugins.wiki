@@ -35,3 +35,9 @@ They rewrite the desired CSS rule, adding a `.card` before. For example:
         background-color: orange;
         color: blue;
     }
+
+### Alternative
+
+Some people also achieved this customization with the following rule: 
+
+    code#typeans { font-family: "Verdana"; font-size: 20px;} #typeans { width: 150px; } center { display:inline; }
