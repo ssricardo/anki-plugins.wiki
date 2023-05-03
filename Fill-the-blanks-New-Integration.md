@@ -3,6 +3,8 @@ The add-on Fill in the blanks is having a major change, with a (almost) complete
 In this new integration, a distinct filter is used. 
 That is, the add-on won't override the existing type:cloze from Anki. Instead the new filter is: _fill-blanks:cloze_.  
 
+> Only in recent versions >= 2.1.60
+
 ## Why
 
 With this it'll be possible to have both behaviors. That is, the add-on and still the classic type:cloze on the desired cards. 
