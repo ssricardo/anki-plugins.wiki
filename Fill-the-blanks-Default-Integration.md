@@ -3,7 +3,7 @@ The add-on Fill in the blanks is having a major change, with a (almost) complete
 In this new integration, a distinct filter is used. 
 That is, the add-on won't override the existing type:cloze from Anki. Instead the new filter is: _fill-blanks:cloze_.  
 
-> Only in recent versions >= 2.1.60
+> Only in recent versions >= 2.1.60. It starts to be the default (and only supported) integration from 2025 on.
 
 ## Why
 
@@ -17,22 +17,12 @@ In the app, no add-on works. But then, instead of messing the card up, it'll be 
 * In the (NoteType) Template editor, instead of having only cloze:NameOfField, use:
 `fill-blanks:cloze:FieldName` (ex: fill-blanks:cloze:Text)
 
-### Configuration
+~### Configuration~
 
-Initially this is disabled by default. 
-To enable the new integration, use the config:
-
-* enable-new-filter: true
-
-Likewise, to disable the older integration, use:
-
-* override-type-cloze: false
+This is now the only supported integration. No configuration is needed in the Add-ons page.   
+Only the abovementioned config in the card template is needed (fill-blanks:cloze:FieldName)
 
 ### Formatting (Styles)
 
-> Still work in progress
-
-* ftb-md (default)
-* ftb-xs (for very small inputs)
-* ftb-sm (small)
-* ftb-lg (large)
+There's specific page for customizing the Styles now. 
+Check it out (in this same Wiki)
