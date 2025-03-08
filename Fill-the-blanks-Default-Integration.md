@@ -22,6 +22,11 @@ In the app, no add-on works. But then, instead of messing the card up, it'll be 
 This is now the only supported integration. No configuration is needed in the Add-ons page.   
 Only the abovementioned config in the card template is needed (fill-blanks:cloze:FieldName)
 
+#### Issues after updating?
+
+Check out if this applies to you:  
+https://github.com/ssricardo/anki-plugins/issues/158
+
 ### Formatting (Styles)
 
 There's specific page for customizing the Styles now. 
