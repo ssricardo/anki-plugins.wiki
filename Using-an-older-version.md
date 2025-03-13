@@ -3,7 +3,11 @@ For such cases, you can downgrade the version of a specific add-on on your local
 
 ## Available releases
 
-Releases are available [[here] - Releases](https://github.com/ssricardo/anki-plugins/releases/tag/fill-blanks-2023).
+Releases are available [[here] - Releases](https://github.com/ssricardo/anki-plugins/releases/tag/fill-blanks-2023).  
+
+### Be Aware
+
+**No fix, updates or support are provided** for legacy versions. You're on your own, ok?!
 
 ## How to
 
